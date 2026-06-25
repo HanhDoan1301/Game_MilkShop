@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Selectable
+  - Cup
+  - TrashBin
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Customer
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Rock
+    uniqueID: 709049083
+    locked: 0
+  - name: Wall
+    uniqueID: 1894491753
+    locked: 0
+  - name: Floor
+    uniqueID: 3517691761
+    locked: 0
+  - name: Road
+    uniqueID: 573965689
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Table
+    uniqueID: 1596378793
+    locked: 0
+  - name: Deco
+    uniqueID: 1278228389
+    locked: 0
+  - name: Topping
+    uniqueID: 3733208271
+    locked: 0
+  - name: CocTS
+    uniqueID: 422440575
+    locked: 0
+  - name: Player
+    uniqueID: 744357291
+    locked: 0
+  - name: Reception
+    uniqueID: 4188000195
+    locked: 0
+  - name: thuNgan
+    uniqueID: 359029381
+    locked: 0
+  - name: Cup
+    uniqueID: 408547339
+    locked: 0
+  m_RenderingLayers:
+  - Default
