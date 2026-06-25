@@ -6,16 +6,6 @@ public class CupData : MonoBehaviour
     // Danh sách topping trong cốc
     public List<string> toppings = new List<string>();
 
-    // Hàm thêm topping
-    //public void AddTopping(string toppingName)
-    //{
-    //    if (!toppings.Contains(toppingName))
-    //    {
-    //        toppings.Add(toppingName);
-    //        //Debug.Log("Đã thêm topping: " + toppingName);
-    //    }
-    //}
-
     public void AddTopping(string toppingName)
     {
         if (!toppings.Contains(toppingName))
